@@ -20,6 +20,7 @@ import {
   Sparkles,
   Gamepad2,
   Users,
+  type LucideIcon,
 } from 'lucide-react-native';
 
 const COLORS = {
@@ -245,7 +246,7 @@ function CommunityScreen() {
 }
 
 function GlassTabBar({ state, descriptors, navigation }: BottomTabBarProps) {
-  const icons: Record<string, React.ComponentType<{ color?: string; size?: number; strokeWidth?: number }>> = {
+  const icons: Record<string, LucideIcon> = {
     Chats: MessageCircle,
     Calls: Phone,
     Updates: Sparkles,
