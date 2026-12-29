@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "TALK MORE",
+    "slug": "talk-more",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "talkmore",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#09070A",
+    "splash": {
+      "backgroundColor": "#09070A",
+      "resizeMode": "contain"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.venny.talkmore"
+    },
+    "android": {
+      "package": "com.venny.talkmore",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#09070A"
+      },
+      "softwareKeyboardLayoutMode": "resize"
+    }
+  }
+}
